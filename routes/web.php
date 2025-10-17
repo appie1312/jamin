@@ -3,6 +3,7 @@
 use livewire\Volt\Volt;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AllergeenController;
+use App\Http\Controllers\MagazijnController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -14,6 +15,10 @@ Route::post('/Allergeen', [AllergeenController::class, 'store'])->name('allergee
 Route::delete('/Allergeen/{id}', [AllergeenController::class, 'destroy'])->name('allergeen.destroy');
 Route::get('/Allergeen/{id}/edit', [AllergeenController::class, 'edit'])->name('allergeen.edit');
 Route::put('/Allergeen/{id}', [AllergeenController::class, 'update'])->name('allergeen.update');
+
+Route::get('/Magazijn', [MagazijnController::class, 'index'])->name('magazijn.index');
+Route::get('/Magazijn/allergeen/{id}', [MagazijnController::class, 'getAllergeen'])->name('magazijn.allergeen');
+Route::get('/Magazijn/leverancier/{id}', [MagazijnController::class, 'getLeverancierInfo'])->name('magazijn.leverancier');
 
 Route::view('dashboard', 'dashboard')
     ->middleware(['auth', 'verified'])
