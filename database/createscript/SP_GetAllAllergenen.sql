@@ -1,4 +1,4 @@
-USE laravel;
+USE jamin;
 
 DROP PROCEDURE IF EXISTS `SP_GetAllAllergenen`;
 DELIMITER $$
