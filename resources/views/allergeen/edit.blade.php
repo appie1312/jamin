@@ -12,7 +12,7 @@
     <div class="container d-flex justify-content-center align-items-center min-vh-100">
         <div class="col-md-6">
 
-            <div class="card shadow-lg rounded-4">
+            <div class="card shadow-lg ">
                 <div class="card-header bg-primary text-white text-center">
                     <h4 class="mb-0">{{ $title ?? 'Bewerk Allergeen' }}</h4>
                 </div>
