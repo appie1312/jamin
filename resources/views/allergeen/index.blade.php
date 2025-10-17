@@ -9,19 +9,13 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 
-    <style>
-        body { background: linear-gradient(135deg, #f8fafc 0%, #e2eafc 100%); min-height: 100vh; }
-        .main-card { border-radius: 1rem; border: none; }
-        .header-bar { background: #0d6efd; color: #fff; border-radius: 1rem 1rem 0 0; padding: 2rem 1.5rem 1rem; margin-bottom: 2rem; box-shadow: 0 2px 8px rgba(13,110,253,0.08); }
-        .btn-primary { border-radius: 2rem; }
-        .table thead th { background: #e9ecef; }
-    </style>
+
 </head>
 <body>
 <div class="container py-5">
-    <div class="row justify-content-center">
+    <div class="row justify-content-center align-text-center">
         <div class="col-lg-9 col-xl-8">
-            <div class="card main-card shadow-lg">
+            <div class="card main-card">
                 <div class="header-bar">
                     <h1 class="mb-0" style="font-weight: 700;">{{ $title }}</h1>
                     <p class="mb-0" style="font-size: 1.1rem;">Overzicht van alle allergenen</p>
@@ -64,7 +58,6 @@
                                         <td>{{ $allergeen->Naam }}</td>
                                         <td>{{ $allergeen->Omschrijving }}</td>
                                         <td class="text-center">
-                                            {{-- Verwijderen --}}
                                             <form action="{{ route('allergeen.destroy', $allergeen->Id) }}" method="POST" style="display:inline;">
                                                 @csrf
                                                 @method('DELETE')
@@ -74,12 +67,14 @@
                                                 </button>
                                             </form>
 
-                                            {{-- Bewerken (GEEN form nodig, gewoon een link) --}}
                                             <a href="{{ route('allergeen.edit', $allergeen->Id) }}" class="btn btn-warning btn-sm">
                                                 <i class="bi bi-pencil-square"></i> Bewerken
                                             </a>
-                                        </td>
 
+                                            <a href="#" class="btn btn-info btn-sm text-white">
+                                                <i class="bi bi-eye"></i> details
+                                            </a>
+                                        </td>
                                     </tr>
                                 @empty
                                     <tr>
