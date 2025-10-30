@@ -22,8 +22,9 @@ class MagazijnController extends Controller
 
     public function getAllergeen($id)
     {
+        $product = $this->magazijnModel->getProductById($id);
         $allergenen = $this->magazijnModel->getAllergeenById($id);
-        return view('magazijn.allergeen', compact('allergenen'));
+        return view('magazijn.allergeen', compact('product', 'allergenen'));
     }
 
       public function getLeverancierInfo(int $id)
