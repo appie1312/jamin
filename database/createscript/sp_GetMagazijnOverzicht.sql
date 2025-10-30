@@ -14,7 +14,7 @@ BEGIN
     FROM Magazijn AS M
     INNER JOIN Product AS P 
         ON M.ProductId = P.Id
-    ORDER BY P.Barcode desc;
+    ORDER BY M.Id desc;
     END$$
 
 DELIMITER ;
