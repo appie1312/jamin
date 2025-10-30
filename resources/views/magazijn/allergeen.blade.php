@@ -17,6 +17,16 @@
                 </div>
 
                 <div class="card-body">
+                    <div class="product-info mb-4">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <p class="mb-1"><strong>Product naam:</strong> {{ $product->Naam }}</p>
+                            </div>
+                            <div class="col-md-6">
+                                <p class="mb-1"><strong>Barcode:</strong> {{ $product->Barcode }}</p>
+                            </div>
+                        </div>
+                    </div>
 
                     <div class="table-responsive">
                         <table class="table table-hover align-middle text-center">
