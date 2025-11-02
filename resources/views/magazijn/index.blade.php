@@ -7,21 +7,21 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 </head>
-<body>
+<body class="bg-light">
 <div class="container py-5">
     <div class="row justify-content-center align-text-center">
         <div class="col-lg-10 col-xl-9">
-            <div class="card main-card">
+            <div class="card main-card shadow-lg border-0 rounded-4 p-4">
                 <div class="header-bar">
-                    <h1 class="mb-0 fw-bold">Overzicht Magazijn</h1>
-                    <p class="mb-0 fs-5">Overzicht van alle artikelen in het magazijn</p>
+                    <h1 class="ms-3 fw-bold">Overzicht Magazijn</h1>
+                    <p class="ms-4 fs-5">Overzicht van alle artikelen in het magazijn</p>
                 </div>
 
                 <div class="card-body">
 
                     <div class="table-responsive">
                         <table class="table table-hover align-middle text-center">
-                            <thead class="table-dark">
+                            <thead class="table-secondary">
                                 <tr>
                                     <th>Barcode</th>
                                     <th>Naam</th>
@@ -41,14 +41,14 @@
                                         <td>
                                             <!-- Knop die de SP sp_GetAllergeenById oproept via route of modal -->
                                             <a href="{{ route('magazijn.allergeen', ['id' => $row->Id]) }}"
-                                               class="btn btn-info btn-sm text-white">
+                                               class="btn btn-outline-info btn-sm ">
                                                 <i class="bi bi-eye"></i> Bekijk
                                             </a>
                                         </td>
                                         <td>
                                             <!-- Knop die de SP sp_GetLeverancierInfo oproept via route of modal -->
                                             <a href="{{ route('magazijn.leverancier', ['id' => $row->Id]) }}"
-                                               class="btn btn-secondary btn-sm text-white">
+                                               class="btn btn-outline-secondary btn-sm">
                                                 <i class="bi bi-truck"></i> Bekijk
                                             </a>
                                         </td>
